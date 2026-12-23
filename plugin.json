@@ -1,0 +1,16 @@
+{
+  "name": "probably-stolen-publish",
+  "displayName": "深空当铺工坊发布",
+  "version": "1.0.0",
+  "description": "《深空当铺：可能是偷的》（Probably Stolen）Steam 创意工坊模组离线合规检查、打包与 Steamworks API 直连上传插件。",
+  "author": {
+    "name": "lzzd555"
+  },
+  "repository": "https://github.com/lzzd555/probably-stolen-publish",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我检查并清理一个深空当铺模组目录，确认能通过创意工坊安全扫描",
+    "使用 Steam API 将我打包好的深空当铺模组先私密上传到创意工坊测试",
+    "更新我已发布的深空当铺创意工坊模组内容和更新日志"
+  ]
+}

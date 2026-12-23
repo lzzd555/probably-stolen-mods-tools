@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Minimalist cyberpunk cassette + workshop upload badge -->
+  <rect x="14" y="28" width="100" height="72" rx="10" fill="#16213e" stroke="#00e5ff" stroke-width="4.5"/>
+  <!-- Top label strip -->
+  <rect x="26" y="38" width="76" height="14" rx="3" fill="#ff2a85"/>
+  <!-- Cassette tape window -->
+  <rect x="30" y="60" width="68" height="24" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Left & right reels -->
+  <circle cx="46" cy="72" r="7" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="46" cy="72" r="2.2" fill="#00e5ff"/>
+  <circle cx="82" cy="72" r="7" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="82" cy="72" r="2.2" fill="#00e5ff"/>
+  <!-- Bottom notch -->
+  <path d="M40 100 L46 90 H82 L88 100" fill="#0f172a" stroke="#00e5ff" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Upload arrow badge (top-right corner) -->
+  <circle cx="96" cy="34" r="18" fill="#00e5ff" stroke="#16213e" stroke-width="3.5"/>
+  <path d="M96 42 V27 M96 27 L89 34 M96 27 L103 34" fill="none" stroke="#16213e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
